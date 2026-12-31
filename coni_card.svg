@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b2e"/>
+      <stop offset="0.6" stop-color="#262046"/>
+      <stop offset="1" stop-color="#3a2552"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" x2="1">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#b48ef0"/>
+      <stop offset="1" stop-color="#f4a7c9"/>
+    </linearGradient>
+    <radialGradient id="node">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#b48ef0"/>
+      <stop offset="1" stop-color="#b48ef0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 L0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="r"><rect width="900" height="230" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="900" height="230" fill="url(#bg)"/>
+    <rect width="900" height="230" fill="url(#grid)"/>
+    <rect width="900" height="4" fill="url(#acc)"/>
+
+    <!-- neuron network -->
+    <g stroke="#b48ef0" stroke-opacity="0.35" stroke-width="1.2">
+      <line x1="690" y1="60" x2="770" y2="40"/><line x1="770" y1="40" x2="840" y2="85"/>
+      <line x1="690" y1="60" x2="740" y2="120"/><line x1="740" y1="120" x2="840" y2="85"/>
+      <line x1="740" y1="120" x2="700" y2="180"/><line x1="740" y1="120" x2="815" y2="170"/>
+      <line x1="815" y1="170" x2="840" y2="85"/><line x1="700" y1="180" x2="815" y2="170"/>
+    </g>
+    <g>
+      <circle cx="690" cy="60" r="16" fill="url(#node)"><animate attributeName="r" values="12;18;12" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="770" cy="40" r="12" fill="url(#node)"><animate attributeName="r" values="10;15;10" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="840" cy="85" r="16" fill="url(#node)"><animate attributeName="r" values="13;19;13" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="740" cy="120" r="20" fill="url(#node)"><animate attributeName="r" values="16;23;16" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="180" r="12" fill="url(#node)"><animate attributeName="r" values="9;14;9" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="815" cy="170" r="14" fill="url(#node)"><animate attributeName="r" values="11;17;11" dur="3.1s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- travelling spike -->
+    <circle r="3.5" fill="#f4a7c9">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M690 60 L740 120 L815 170 L840 85 L770 40 L690 60"/>
+    </circle>
+
+    <!-- text -->
+    <rect x="40" y="34" width="196" height="28" rx="14" fill="#b48ef0" fill-opacity="0.18" stroke="#b48ef0" stroke-opacity="0.6"/>
+    <circle cx="58" cy="48" r="5" fill="#73d0c0"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="72" y="53" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6e1ff" letter-spacing="1.5">NOW · MAR 2027 ~</text>
+
+    <text x="40" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#acc)">CONI Lab</text>
+    <text x="40" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#c9c6e8">Computational NeuroIntelligence Lab</text>
+    <text x="40" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9d9abf">Undergraduate Researcher · The Catholic University of Korea</text>
+
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">
+      <rect x="40" y="184" width="54" height="24" rx="12" fill="#7aa2f7" fill-opacity="0.22"/><text x="67" y="200" text-anchor="middle" fill="#a9c2ff">EEG</text>
+      <rect x="102" y="184" width="54" height="24" rx="12" fill="#73d0c0" fill-opacity="0.22"/><text x="129" y="200" text-anchor="middle" fill="#9fe6d9">ECG</text>
+      <rect x="164" y="184" width="58" height="24" rx="12" fill="#b48ef0" fill-opacity="0.22"/><text x="193" y="200" text-anchor="middle" fill="#d3bdfb">fMRI</text>
+      <rect x="230" y="184" width="104" height="24" rx="12" fill="#f4a7c9" fill-opacity="0.22"/><text x="282" y="200" text-anchor="middle" fill="#fbc8dd">Time Series</text>
+      <rect x="342" y="184" width="54" height="24" rx="12" fill="#ffb86c" fill-opacity="0.22"/><text x="369" y="200" text-anchor="middle" fill="#ffd2a3">BCI</text>
+    </g>
+  </g>
+</svg>

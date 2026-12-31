@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#b48ef0"/>
+      <stop offset="1" stop-color="#f4a7c9"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path id="w" d="M0 35 L60 35 Q70 35 75 28 T90 35 L140 35 Q150 35 155 20 L162 55 L170 10 L178 50 L185 35 L250 35 Q262 35 268 30 T290 35 L340 35 Q352 35 358 22 L366 52 L374 14 L382 46 L390 35 L460 35 Q472 35 478 29 T500 35 L560 35 Q572 35 578 18 L586 56 L594 12 L602 48 L610 35 L680 35 Q692 35 698 30 T720 35 L770 35 Q782 35 788 24 L796 52 L804 16 L812 44 L820 35 L900 35"
+        fill="none" stroke="url(#g)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"
+        stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" values="1400;0;0" keyTimes="0;0.6;1" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4.5" fill="#ffffff" stroke="#b48ef0" stroke-width="2" filter="url(#glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.6;1" calcMode="linear">
+      <mpath href="#w"/>
+    </animateMotion>
+  </circle>
+</svg>
